@@ -16,3 +16,5 @@ I'm a Year-4 Data Science student at [City University of Hong Kong](https://www.
 Harmonic analysis · Portfolio management
 
 📍 Based in Hong Kong
+
+Email: zhentian6-c@my.cityu.edu.hk
