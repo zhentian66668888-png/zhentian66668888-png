@@ -2,6 +2,8 @@
 
 I'm a Year-4 Data Science student at [City University of Hong Kong](https://www.cityu.edu.hk/), with interests spanning frontier mathematics and AI.
 
+Email: zhentian6-c@my.cityu.edu.hk
+
 #### Selected projects
 
 - [**diabetes-health-indicators-analysis**](https://github.com/zhentian66668888-png/diabetes-health-indicators-analysis) — Health-indicator modeling with classification and regression pipelines
@@ -16,5 +18,3 @@ I'm a Year-4 Data Science student at [City University of Hong Kong](https://www.
 Harmonic analysis · Portfolio management
 
 📍 Based in Hong Kong
-
-Email: zhentian6-c@my.cityu.edu.hk
